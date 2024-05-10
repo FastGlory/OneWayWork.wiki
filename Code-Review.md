@@ -5,6 +5,7 @@
 ***
 
 ### Objectif 
+
 La revue de code est un processus essentiel dans le développement. Elle joue un rôle important dans l'amélioration de la qualité du code.
 Il s'agit d'une analyse méthodique du code par des pairs ou des développeurs expérimentés afin de repérer les éventuelles erreurs, d'améliorer les 
 performances et assurer le respect des normes de programmation.
@@ -16,3 +17,12 @@ Il est important de réviser le code pour diverses raisons. En premier lieu, ell
 > Le code est également révisé afin de respecter les normes de codage et les meilleures pratiques. Il est possible que plusieurs équipes aient leurs propres directives et conventions de codage. La modification du code permet d'assurer le respect de ces normes de manière cohérente tout au long du projet.
 
 > Enfin, il est important de réviser le code afin de créer un code de qualité qui soit stable, lisible et compréhensible. Elle offre la possibilité de repérer les éventuelles erreurs et bogues, d'améliorer les performances et de s'assurer du respect des normes de codage.
+
+## Éléments à considérer lors de la revue de code
+
+* Respect des normes du codage de l'équipe.
+* Le code est clair et facile à lire.
+* Performance du code.
+* Protection contre les tests (si nécessaire).
+* Considérations la sécurité.
+* Conserver la flexibilité et la durabilité du code.
