@@ -1,3 +1,6 @@
+
+
+
 La revue de code est un processus essentiel dans le développement. Elle joue un rôle important dans l'amélioration de la qualité du code.
 Il s'agit d'une analyse méthodique du code par des pairs ou des développeurs expérimentés afin de repérer les éventuelles erreurs, d'améliorer les 
 performances et assurer le respect des normes de programmation.
