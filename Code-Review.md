@@ -26,3 +26,5 @@ Il est important de réviser le code pour diverses raisons. En premier lieu, ell
 * Protection contre les tests (si nécessaire).
 * Considérations la sécurité.
 * Conserver la flexibilité et la durabilité du code.
+
+## Processus de Revue de Code
